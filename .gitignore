@@ -1,0 +1,5 @@
+*.o
+coders/codexion
+coders/codexion_tsan
+__pycache__/
+.DS_Store
